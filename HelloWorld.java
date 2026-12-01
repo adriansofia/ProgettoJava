@@ -1,0 +1,1 @@
+public class HelloWorld {private String toPrint;public HelloWorld(String print) {this.toPrint = print;}public void print() {System.out.println(this.toPrint);}public static void main (String[] args) {HelloWorld ciaoMondo = new HelloWorld("Hello World!!!");ciaoMondo.print();System.out.println("Hello World!");}}
